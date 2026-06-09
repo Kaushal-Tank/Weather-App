@@ -5,17 +5,12 @@ plugins {
 
 android {
     namespace = "com.example.weatherapplication"
-    compileSdk {
-        version = release(36) {
-            minorApiLevel = 1
-        }
-    }
+    compileSdk = 37
 
     defaultConfig {
         applicationId = "com.example.weatherapplication"
         minSdk = 28
-        //noinspection OldTargetApi
-        targetSdk = 36
+        targetSdk = 37
         versionCode = 1
         versionName = "1.0"
 
@@ -69,8 +64,5 @@ dependencies {
 
     // Lifecycle ViewModel
     implementation(libs.androidx.lifecycle.viewmodel.compose)
-
-    // Activity Compose
-    implementation(libs.androidx.activity.compose)
 
 }

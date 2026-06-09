@@ -1,4 +1,4 @@
-package com.example.weatherapplication.ui.component
+package com.example.weatherapplication.ui.component.mainscreen
 
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background

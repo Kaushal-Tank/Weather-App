@@ -1,6 +1,7 @@
 package com.example.weatherapplication.ui.viewmodel
 
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.lifecycle.ViewModel
@@ -20,7 +21,7 @@ class WeatherMainScreenViewModel(
     var windSpeed by mutableStateOf("")
         private set
 
-    var weatherCode by mutableStateOf(0)
+    var weatherCode by mutableIntStateOf(0)
         private set
 
     fun searchWeather(cityName: String) {
@@ -36,7 +37,7 @@ class WeatherMainScreenViewModel(
                 temperature = weather.hourly.temperature_2m.firstOrNull()?.toString() ?: "N/A"
                 humidity = weather.hourly.relative_humidity_2m.firstOrNull()?.toString() ?: "N/A"
                 windSpeed = weather.hourly.wind_speed_10m.firstOrNull()?.toString() ?: "N/A"
-                weatherCode = (weather.hourly.weather_code ?: 0) as Int
+                weatherCode = weather.hourly.weather_code.firstOrNull() ?: 0
             }
 
         }

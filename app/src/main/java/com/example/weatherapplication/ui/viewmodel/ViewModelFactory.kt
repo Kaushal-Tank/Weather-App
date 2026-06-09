@@ -3,7 +3,6 @@ package com.example.weatherapplication.ui.viewmodel
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
 import com.example.weatherapplication.data.repository.WeatherRepository
-import com.example.weatherapplication.ui.screen.WeatherMainScreen
 
 @Suppress("UNCHECKED_CAST")
 class ViewModelFactory (private val repo: WeatherRepository): ViewModelProvider.Factory{
